@@ -6,10 +6,14 @@
 
 Prospecção, atendimento, follow-up e negociação com processo: funil organizado, retorno no prazo e conversa direta com quem decide. Tecnologia entra como ferramenta dentro das vendas — para organizar a rotina comercial e não deixar oportunidade morrer por esquecimento —, não como fim em si.
 
+## Certificação
+
+- **AWS Certified AI Practitioner** — emitida em 17 de dezembro de 2026, válida até dezembro de 2029. Prova complementar de que tecnologia, para mim, é ferramenta de trabalho levada a sério.
+
 ## O que você encontra aqui
 
-- **[contato](https://github.com/ailton7898-hue/contato-comercial)** — minha página de contato comercial, no ar em [ailton7898-hue.github.io/contato-comercial](https://ailton7898-hue.github.io/contato-comercial/).
-- **[portfolio](https://github.com/ailton7898-hue/nexa-projeto)** — a **Nexa**, projeto que construo para organizar vendas: CRM em formato Kanban com atendimento e qualificação pelo WhatsApp, do primeiro contato até a negociação.
+- **[contato-comercial](https://github.com/ailton7898-hue/contato-comercial)** — minha página de contato comercial, no ar em [ailton7898-hue.github.io/contato-comercial](https://ailton7898-hue.github.io/contato-comercial/).
+- **[nexa-projeto](https://github.com/ailton7898-hue/nexa-projeto)** — a **Nexa**, projeto que construo para organizar vendas: CRM em formato Kanban com atendimento e qualificação pelo WhatsApp, do primeiro contato até a negociação.
 - **[space-slither](https://github.com/ailton7898-hue/space-slither)** — um jogo web/PWA em JavaScript, projeto pessoal de estudo.
 
 ## Fale comigo
