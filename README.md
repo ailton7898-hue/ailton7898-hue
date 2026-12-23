@@ -8,8 +8,8 @@ Prospecção, atendimento, follow-up e negociação com processo: funil organiza
 
 ## O que você encontra aqui
 
-- **[contato](https://github.com/ailton7898-hue/contato)** — minha página de contato comercial, no ar em [ailton7898-hue.github.io/contato](https://ailton7898-hue.github.io/contato/).
-- **[portfolio](https://github.com/ailton7898-hue/portfolio)** — a **Nexa**, projeto que construo para organizar vendas: CRM em formato Kanban com atendimento e qualificação pelo WhatsApp, do primeiro contato até a negociação.
+- **[contato](https://github.com/ailton7898-hue/contato-comercial)** — minha página de contato comercial, no ar em [ailton7898-hue.github.io/contato-comercial](https://ailton7898-hue.github.io/contato-comercial/).
+- **[portfolio](https://github.com/ailton7898-hue/nexa-projeto)** — a **Nexa**, projeto que construo para organizar vendas: CRM em formato Kanban com atendimento e qualificação pelo WhatsApp, do primeiro contato até a negociação.
 - **[space-slither](https://github.com/ailton7898-hue/space-slither)** — um jogo web/PWA em JavaScript, projeto pessoal de estudo.
 
 ## Fale comigo
